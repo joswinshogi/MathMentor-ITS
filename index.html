@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MathMentor ITS</title><link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script></head>
+<body><main>
+<header><h1>MathMentor ITS</h1><div id="who"></div></header>
+<p class="sub">Pick a skill and solve it step by step. Type one equation or inequality per step (&lt;= and &gt;= are fine).</p>
+<div id="bars"></div>
+<section class="card"><div id="lab"></div><div id="prob"><span id="pl"></span> <span id="pm"></span></div></section>
+<ol id="steps"></ol>
+<div class="row"><input id="in" autocomplete="off"><button id="chk">Check step</button><button id="hint">Hint</button><button id="wk">Worked step</button></div>
+<div id="hc"></div>
+<div id="fb" role="status"></div>
+<div class="row"><button id="next" disabled>Next task</button><button id="dsh">Dashboard</button><button id="exp">Export log</button><button id="rst">Reset</button></div>
+<section id="dash" class="card" hidden></section>
+</main>
+<script defer src="js/domainModel.js"></script><script defer src="js/studentModel.js"></script>
+<script defer src="js/tutorModel.js"></script><script defer src="js/ui.js"></script>
+</body></html>
