@@ -1,0 +1,69 @@
+:root{--bg:#fff;--fg:#1c1c1e;--mut:#6b6b70;--line:#d9d9de;--ac:#0f766e;--bad:#b42318;--hint:#fff7d6;--ok:#e3f6ee}
+@media(prefers-color-scheme:dark){:root{--bg:#18181b;--fg:#f2f2f3;--mut:#a0a0a8;--line:#3a3a40;--ac:#2dd4bf;--bad:#f87171;--hint:#3a3318;--ok:#17322a}}
+body{
+    margin:0;
+    background:var(--bg);
+    color:var(--fg);
+    font:16px/1.5 system-ui,sans-serif
+}
+main{
+    max-width:640px;
+    margin:0 auto;
+    padding:20px
+}
+h1{
+    margin:0}.sub{color:var(--mut)
+}
+.bar{
+    display:grid;
+    grid-template-columns:1fr 90px 90px;
+    gap:8px;
+    align-items:center;
+    width:100%;
+    margin:4px 0;
+    padding:8px 10px;
+    border:1px solid var(--line);
+    border-radius:8px;
+    background:none;
+    color:inherit;
+    text-align:left;
+    cursor:pointer;
+    font:inherit
+}
+.bar.on{
+    border-color:var(--ac);
+    outline:1px solid var(--ac)
+}
+.bar i{
+    display:block;
+    height:8px;
+    background:var(--line);
+    border-radius:4px}.bar b{display:block;height:8px;background:var(--ac);border-radius:4px}
+.bar em{
+    font-style:normal;
+    color:var(--mut);
+    font-size:13px
+}
+.card{
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:14px;
+    margin:14px 0
+}
+#lab{
+    color:var(--mut);
+    font-size:13px}#prob{font-size:24px;margin-top:4px
+}
+.row{
+    display:flex;
+    gap:8px;
+    margin:10px 0}input{flex:1;padding:8px;font:inherit;border:1px solid var(--line);border-radius:6px;background:none;color:inherit}
+button{
+    padding:8px 12px;
+    font:inherit;border:1px solid var(--line);border-radius:6px;background:none;color:inherit;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+#fb{min-height:48px;padding:10px;border-radius:8px;background:var(--line)}
+#fb.err{color:var(--bad)}#fb.hint{background:var(--hint)}#fb.ok{background:var(--ok)}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}#who{color:var(--mut);font-size:14px}
+#hc{color:var(--mut);font-size:14px}#dash h2{margin:0 0 8px;font-size:18px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:6px;border-bottom:1px solid var(--line);text-align:left}
